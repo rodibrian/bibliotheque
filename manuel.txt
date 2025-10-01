@@ -1,0 +1,54 @@
+==============================================
+MANUEL D’UTILISATION – SITE DE LIVRES ET COMMENTAIRES
+==============================================
+
+Développé par : Rodi Brian
+Année : 2020
+Technologies : PHP, MySQL, HTML, CSS, Bootstrap
+Base de données : MySQL (livre, commentaire)
+
+----------------------------------------------
+A. Présentation du site
+----------------------------------------------
+Le site permet de :  
+- Consulter la liste des livres disponibles.  
+- Laisser des commentaires pour chaque livre.  
+- Contacter le développeur via la page “Contactez-moi”.  
+- Afficher les informations générales sur la page via “À propos”.
+
+----------------------------------------------
+B. Fonctionnalités principales
+----------------------------------------------
+1. **Liste des livres**  
+   - Affichage dynamique des livres depuis la base de données MySQL.  
+   - Chaque livre comprend : Titre, Auteur, Description, Image et Chemin du fichier.  
+
+2. **Commentaires**  
+   - Les utilisateurs peuvent laisser un commentaire avec un pseudonyme.  
+   - Les trois derniers commentaires sont affichés par ordre décroissant.  
+   - Tous les commentaires sont stockés dans la table `commentaire`.  
+
+3. **Contact & Informations**  
+   - Informations de contact du développeur : téléphone, email et adresse.  
+   - Liens vers les réseaux sociaux : Facebook, Instagram, YouTube, WhatsApp, Twitter.  
+
+----------------------------------------------
+C. Mode d’utilisation
+----------------------------------------------
+- **Consulter les livres** : accéder à la section “Livres disponibles” pour visualiser les livres.  
+- **Laisser un commentaire** : remplir le pseudonyme et le champ commentaire puis cliquer sur “Envoyer”.  
+- **Contacter le développeur** : consulter la section “Contactez-moi” pour les informations nécessaires.  
+- **À propos** : consulter la section “À propos de la page” pour plus d’informations sur le site.
+
+----------------------------------------------
+D. Base de données
+----------------------------------------------
+- **Table `livre`** : contient les informations des livres (titre, auteur, description, image, chemin).  
+- **Table `commentaire`** : contient les pseudonymes, commentaires et date/heure de publication.  
+- Connexion via PDO : `mysql:host=localhost;dbname=said`.
+
+----------------------------------------------
+E. À propos
+----------------------------------------------
+Ce site est conçu pour présenter des livres en ligne et permettre aux visiteurs de laisser des commentaires.  
+Il est idéal pour la gestion de petites bibliothèques et pour apprendre à manipuler PHP et MySQL avec interface web.
